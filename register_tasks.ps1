@@ -47,7 +47,7 @@ function Resolve-StablePwsh {
 }
 
 # ── 작업 정의 ─────────────────────────────────────────────────
-# 2026-10-21 시점의 실제 설정을 그대로 옮긴 것이다. 바꾸려면 여기를 고친다.
+# 2026-10-21 시점의 실제 설정을 옮긴 것이다(게이트 주기만 2026-11-30에 1시간으로 바꿈). 바꾸려면 여기를 고친다.
 function Get-TaskPlan {
     param([string]$Root)
     @(
@@ -55,7 +55,7 @@ function Get-TaskPlan {
             Name       = '퇴직연금 주요 이슈 게이트'
             Script     = Join-Path $Root 'run_gate.ps1'
             StartTime  = '07:00'
-            Interval   = (New-TimeSpan -Minutes 15)
+            Interval   = (New-TimeSpan -Hours 1)     # 2026-11-30: 15분 → 1시간
             Duration   = (New-TimeSpan -Hours 13)
             OnBattery  = $false   # 배터리로 바뀌면 멈춘다(데스크톱이라 무관)
         },
