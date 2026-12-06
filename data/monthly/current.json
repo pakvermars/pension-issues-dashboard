@@ -2,7 +2,7 @@
   "period": "monthly",
   "key": "current",
   "label": "2026-11-07 ~ 2026-12-06",
-  "generated_at": "2026-12-07T07:38:56+09:00",
+  "generated_at": "2026-12-07T08:04:01+09:00",
   "item_count": 20,
   "shortfall_note": null,
   "items": [
@@ -30,6 +30,38 @@
           "title": "“부부가 평생 꼬박꼬박 냈는데 0원”…배우자 떠나자 연금 ‘뚝’, 중복지급 상향은",
           "source": "매일경제",
           "url": "https://www.mk.co.kr/article/12217731"
+        }
+      ]
+    },
+    {
+      "id": "3edc728c1427",
+      "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
+      "summary": "KB국민은행이 고용노동부의 ‘2026년 퇴직연금사업자 평가’에서 39개 사업자 중 종합평가 상위 20%에 들어 우수사업자로 선정됐다. 사전지정운용제도(디폴트옵션) 분야에서는 은행권 최상위 평가를 받았으며, 디폴트옵션 적립금은 2026년 3분기 기준 11조4,339억 원으로 전체 사업자 가운데 가장 많다. 올해 ‘ETF 당일 매매 시스템’ 도입 등 KB스타뱅킹 퇴직연금 서비스를 세 차례 개편했고, 퇴직연금 ETF 라인업은 지난해 말 176종에서 11월 기준 312종으로 늘었다. 지난달 27일부터는 DB·표준형 DC·기업형 IRP 수수료를 인하하고 할인 대상과 폭을 확대했다.",
+      "category": "업계·경쟁사",
+      "importance": 3,
+      "source": "뉴스로드",
+      "published": "2026-12-05",
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68979",
+      "related": [
+        {
+          "title": "하나은행, 퇴직연금 평가 4년 연속 우수사업자 선정…노동부장관상 수상",
+          "source": "퍼블릭타임스",
+          "url": "https://www.public25.com/news/articleView.html?idxno=59548"
+        },
+        {
+          "title": "퇴직연금 우수 3사, 교보·하나·NH…내년 평가 전면 개편",
+          "source": "포쓰저널",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123277"
+        },
+        {
+          "title": "“DB형 최소적립금 충족률 1위”…iM증권, 퇴직연금사업자 평가 특별상 수상",
+          "source": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026120310071233852"
+        },
+        {
+          "title": "미래에셋증권, 5년 연속 퇴직연금 우수사업자 선정",
+          "source": "핸드메이커",
+          "url": "https://www.handmk.com/news/articleView.html?idxno=45765"
         }
       ]
     },
@@ -340,17 +372,6 @@
       "source": "이데일리",
       "published": "2026-11-27",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01095526645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "related": []
-    },
-    {
-      "id": "81bc674fd165",
-      "title": "\"증시 호황 땐 잘나갔는데\"…증권사 퇴직연금 석달 새 4.8조 증발",
-      "summary": "금융감독원 통합연금포털에 따르면 3분기 말 증권사 15곳의 퇴직연금 적립금은 160조2935억원으로 2분기 말보다 4조7533억원(2.88%) 감소했다. 은행(-2.14%), 손해보험(-1.93%), 생명보험(-0.73%)보다 감소율이 높았고 전체 금융권 감소액 11조7565억원의 약 40%가 증권사에서 발생했다. 증권사 IRP 적립금은 65조6262억원에서 62조7119억원으로 2조9143억원(4.44%) 줄었으며, IRP 내 실적배당형은 3조3899억원 감소한 반면 원리금보장형은 4755억원 늘었다. 코스피가 3분기에만 19.33% 하락한 영향으로 풀이되며 4분기에도 추가 감소 가능성이 거론된다.",
-      "category": "업계·경쟁사",
-      "importance": 4,
-      "source": "데일리안",
-      "published": "2026-11-26",
-      "url": "https://www.dailian.co.kr/news/view/1719646/",
       "related": []
     }
   ]
