@@ -1,11 +1,58 @@
 {
   "period": "monthly",
   "key": "current",
-  "label": "2026-11-09 ~ 2026-12-08",
-  "generated_at": "2026-12-09T20:01:08+09:00",
+  "label": "2026-11-10 ~ 2026-12-09",
+  "generated_at": "2026-12-10T07:06:54+09:00",
   "item_count": 20,
   "shortfall_note": null,
   "items": [
+    {
+      "id": "632a87dc1f9e",
+      "title": "삼성증권, 퇴직연금 우수사업자 선정…적립금 증가율도 1위",
+      "summary": "삼성증권이 고용노동부 주관 올해 퇴직연금 사업자평가에서 종합평가 상위 20% 사업자로 선정되며 2년 연속 우수사업자가 됐다. ETF 모으기, 일임형 로보어드바이저, 맞춤형 적립금운용계획서(IPS) 컨설팅, 부채 특성을 반영한 자산배분 제안, 법인별 담당 계리사 배정 등이 긍정적으로 평가됐다. 지난달 말 기준 삼성증권의 퇴직연금 적립금은 25조9000억원이다. 올해 3분기 기준 지난해 말 대비 적립금 증가율은 전 금융업권에서 1위를 기록했다.",
+      "category": "업계·경쟁사",
+      "importance": 4,
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-09",
+      "url": "https://www.fnnews.com/news/202612090926442410",
+      "related": [
+        {
+          "title": "퇴직연금 57조 쌓은 신한, DC 지킨 국민…정부 평가 1위는 하나",
+          "source": "뉴스프리존",
+          "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723496"
+        },
+        {
+          "title": "미래에셋·NH·삼성증권, 퇴직연금 우수사업자 선정…운용·관리 역량 두각",
+          "source": "신아일보",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092952"
+        },
+        {
+          "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
+          "source": "뉴스로드",
+          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68979"
+        },
+        {
+          "title": "하나은행, 퇴직연금 평가 4년 연속 우수사업자 선정…노동부장관상 수상",
+          "source": "퍼블릭타임스",
+          "url": "https://www.public25.com/news/articleView.html?idxno=59548"
+        },
+        {
+          "title": "퇴직연금 우수 3사, 교보·하나·NH…내년 평가 전면 개편",
+          "source": "포쓰저널",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123277"
+        },
+        {
+          "title": "“DB형 최소적립금 충족률 1위”…iM증권, 퇴직연금사업자 평가 특별상 수상",
+          "source": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026120310071233852"
+        },
+        {
+          "title": "미래에셋증권, 5년 연속 퇴직연금 우수사업자 선정",
+          "source": "핸드메이커",
+          "url": "https://www.handmk.com/news/articleView.html?idxno=45765"
+        }
+      ]
+    },
     {
       "id": "058f4d4a721b",
       "title": "사별하면 유족연금 70% 깎이는데…연금공단은 지급률 상향엔 ‘신중’ 왜?",
@@ -30,38 +77,6 @@
           "title": "“부부가 평생 꼬박꼬박 냈는데 0원”…배우자 떠나자 연금 ‘뚝’, 중복지급 상향은",
           "source": "매일경제",
           "url": "https://www.mk.co.kr/article/12217731"
-        }
-      ]
-    },
-    {
-      "id": "3edc728c1427",
-      "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
-      "summary": "KB국민은행이 고용노동부의 ‘2026년 퇴직연금사업자 평가’에서 39개 사업자 중 종합평가 상위 20%에 들어 우수사업자로 선정됐다. 사전지정운용제도(디폴트옵션) 분야에서는 은행권 최상위 평가를 받았으며, 디폴트옵션 적립금은 2026년 3분기 기준 11조4,339억 원으로 전체 사업자 가운데 가장 많다. 올해 ‘ETF 당일 매매 시스템’ 도입 등 KB스타뱅킹 퇴직연금 서비스를 세 차례 개편했고, 퇴직연금 ETF 라인업은 지난해 말 176종에서 11월 기준 312종으로 늘었다. 지난달 27일부터는 DB·표준형 DC·기업형 IRP 수수료를 인하하고 할인 대상과 폭을 확대했다.",
-      "category": "업계·경쟁사",
-      "importance": 3,
-      "source": "뉴스로드",
-      "published": "2026-12-05",
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68979",
-      "related": [
-        {
-          "title": "하나은행, 퇴직연금 평가 4년 연속 우수사업자 선정…노동부장관상 수상",
-          "source": "퍼블릭타임스",
-          "url": "https://www.public25.com/news/articleView.html?idxno=59548"
-        },
-        {
-          "title": "퇴직연금 우수 3사, 교보·하나·NH…내년 평가 전면 개편",
-          "source": "포쓰저널",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123277"
-        },
-        {
-          "title": "“DB형 최소적립금 충족률 1위”…iM증권, 퇴직연금사업자 평가 특별상 수상",
-          "source": "디지털데일리",
-          "url": "https://www.ddaily.co.kr/page/view/2026120310071233852"
-        },
-        {
-          "title": "미래에셋증권, 5년 연속 퇴직연금 우수사업자 선정",
-          "source": "핸드메이커",
-          "url": "https://www.handmk.com/news/articleView.html?idxno=45765"
         }
       ]
     },
@@ -273,36 +288,19 @@
       ]
     },
     {
-      "id": "b1c24b848e68",
-      "title": "줄어든 거래대금에 증권가는 ‘MTS’ 전쟁…AI·배당·연금으로 고객 자산 잡는다",
-      "summary": "증시 조정으로 거래가 위축되자 증권사들이 MTS에 AI 투자정보, 배당 정보, 퇴직연금 ETF 적립식 매수 기능 등을 더하고 있다. 하나증권은 이달부터 DC·IRP 계좌에서 ETF·ETN·리츠를 정기 매수하는 서비스를 개시하며, 3분기 기준 DC·IRP 시장점유율 1위를 달성했다. 3분기 국내 주식시장 일평균 거래대금은 52조4000억원으로 전 분기 대비 41.7% 감소해 증권사 위탁수수료 수익이 크게 줄었다.",
-      "category": "업계·경쟁사",
-      "importance": 3,
-      "source": "조선비즈",
-      "published": "2026-11-09",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/11/09/FUNYZOZV2JH4FLZ7BJYY4STMYI/",
+      "id": "7cb921e34444",
+      "title": "[금융 HOT 뉴스] 삼성운용, 만기매칭 회사채 ETF 2종 순자산 1조원 넘어",
+      "summary": "삼성자산운용은 만기매칭형 회사채 ETF 2종의 합산 순자산이 1조원을 넘어섰다고 9일 밝혔다. 'KODEX 27-12회사채(AA-이상)액티브'와 'KODEX 28-12회사채(AA-이상)액티브'의 순자산은 각각 8870억원, 5475억원이다. 7일 기준 만기수익률은 2027년 12월 만기 상품이 4.095%, 2028년 12월 만기 상품이 4.154%다. 퇴직연금과 연금저축, ISA에서도 투자할 수 있고 퇴직연금 계좌에서는 적립금의 100%까지 투자할 수 있다.",
+      "category": "운용·상품",
+      "importance": 2,
+      "source": "비즈월드",
+      "published": "2026-12-09",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154552",
       "related": [
         {
-          "title": "줄어든 증시 거래대금에 증권가는 ‘MTS 전쟁’",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/stock-finance/2026/11/10/IKPQK3UVDJG2HEUOQJK5EO4OFM/"
-        }
-      ]
-    },
-    {
-      "id": "ea0a4daeeaf0",
-      "title": "소득 여유 있는 가구가 연금도 먼저 받는다…취약가구와 수급 격차",
-      "summary": "한국보건사회연구원 보고서에 따르면 정년 이후 공적연금 수급 전까지의 소득공백기에 경제적 여력이 있는 가구일수록 연금 수급률이 높았다. 정년 전 중위소득 100% 이상을 유지하거나 늘린 가구의 공적연금 조기 수급률은 26.5%, 소득이 절반 미만으로 줄어든 취약가구는 18.1%였다. 월평균 공적연금 수급액은 소득 유지 가구가 191만8000원, 취약가구가 52만7000원으로 3.6배 이상 차이가 났다. 보고서는 필요한 금액만큼 연금을 나눠 받는 '부분연금제' 도입과 건강보험료·기초연금 등과의 연계 구조 정비를 제언했다.",
-      "category": "가입자·사회",
-      "importance": 3,
-      "source": "메디컬투데이",
-      "published": "2026-11-10",
-      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=623884",
-      "related": [
-        {
-          "title": "“노후 소득공백 버티려 연금 당겼는데”…취약층보다 여유 있는 가구가 더 받았다",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10929855?ref=naver"
+          "title": "삼성운용, 만기매칭형 회사채 ETF 2종 순자산 1조 돌파",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20123913"
         }
       ]
     },
@@ -356,6 +354,17 @@
           "url": "https://www.m-i.kr/news/articleView.html?idxno=2023677"
         }
       ]
+    },
+    {
+      "id": "c0fd30413cf0",
+      "title": "'기금형 퇴직연금 잡아라' 하나금융, 그룹 차원 TF 설치",
+      "summary": "하나금융그룹이 지주와 하나은행, 하나증권 등 계열사 퇴직연금 관련 부서가 참여하는 '그룹 기금형 퇴직연금 TFT'를 출범했다고 9일 밝혔다. TFT는 신규 수탁법인 설립과 인가 획득을 위한 사업모델 수립, 기금형 퇴직연금 전용 상품 개발, 관계사별 역할 정립, IT·운영 인프라 구축을 맡는다. 노사정은 올 초 기금형 퇴직연금 활성화에 합의했으며, NH농협금융지주와 한화금융네트워크 등도 퇴직연금 기금화에 대비해 계열사 간 역량을 결집하는 것으로 알려졌다.",
+      "category": "업계·경쟁사",
+      "importance": 4,
+      "source": "이데일리",
+      "published": "2026-12-09",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02046726645676880&mediaCodeNo=257",
+      "related": []
     },
     {
       "id": "fbcc448378af",
