@@ -2,9 +2,9 @@
   "period": "daily",
   "key": "2026-12-09",
   "label": "2026-12-09 (수)",
-  "generated_at": "2026-12-09T10:38:38+09:00",
-  "item_count": 19,
-  "shortfall_note": "오늘 지금까지 나온 관련 기사는 19건입니다. 갱신될수록 늘어납니다.",
+  "generated_at": "2026-12-09T12:05:00+09:00",
+  "item_count": 20,
+  "shortfall_note": null,
   "items": [
     {
       "id": "c0fd30413cf0",
@@ -85,6 +85,16 @@
       "source": "신아일보",
       "published": "2026-12-09",
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092952"
+    },
+    {
+      "id": "35f87e8ab2f4",
+      "title": "[단독] 국책銀 보험 자회사 합친다…IBK연금보험·KDB생명 합병 추진",
+      "summary": "기업은행과 산업은행이 자회사인 IBK연금보험과 KDB생명 간 합병을 유력하게 검토하고 있으며, 실사를 거쳐 이르면 내년 1월 말 합병 계획을 공식화할 계획이다. 합병 이후 IBK연금보험이 존속법인으로 남고 경영권은 기업은행이 쥐며, 합병 비율은 실사와 밸류에이션 평가를 거쳐 산정한다. IBK연금보험은 개인연금과 퇴직연금 등 연금보험 상품만 판매하는 단종 생명보험사로 기은이 100% 출자해 2010년 출범했다. 이번 거래는 공공기관의 유사·중복 기능을 통폐합하는 정부 정책과도 맞닿아 있다.",
+      "category": "업계·경쟁사",
+      "importance": 3,
+      "source": "한국경제",
+      "published": "2026-12-09",
+      "url": "https://www.hankyung.com/article/202612087041r"
     },
     {
       "id": "05758814d83f",
