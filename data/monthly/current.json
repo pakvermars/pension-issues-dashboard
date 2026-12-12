@@ -2,7 +2,7 @@
   "period": "monthly",
   "key": "current",
   "label": "2026-11-12 ~ 2026-12-11",
-  "generated_at": "2026-12-12T08:01:33+09:00",
+  "generated_at": "2026-12-12T09:03:46+09:00",
   "item_count": 20,
   "shortfall_note": null,
   "items": [
@@ -138,6 +138,11 @@
           "title": "금리 경쟁 막아놓고 담합 의심⋯퇴직연금 규제에 갇힌 증권사",
           "source": "이투데이",
           "url": "https://www.etoday.co.kr/news/view/2659456"
+        },
+        {
+          "title": "ELB 담합 조사에… 증권사 자금조달 비상",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/11/2026121019414716725"
         },
         {
           "title": "국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공정위",
