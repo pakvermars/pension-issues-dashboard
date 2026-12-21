@@ -16,6 +16,7 @@ $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $root
 
 . (Join-Path $root 'lock.ps1')
+. (Join-Path $root 'notify.ps1')
 
 $logDir = Join-Path $root 'logs'
 if (-not (Test-Path $logDir)) {
@@ -63,7 +64,14 @@ try {
         --allowedTools Bash Read Write Edit Glob Grep WebSearch WebFetch 2>&1
 
     [System.IO.File]::AppendAllText($log, ($output | Out-String), $utf8)
-    Write-Log "수집 종료 (exit $LASTEXITCODE)"
+    $exitCode = $LASTEXITCODE
+    Write-Log "수집 종료 (exit $exitCode)"
+
+    # 로그인 만료는 사람이 /login을 해야 풀리므로 화면에 알린다(notify.ps1).
+    # 성공한 실행의 보고문에 같은 낱말이 섞일 수 있어, 실패했을 때만 문구를 본다.
+    $authText = if ($exitCode -ne 0) { $output | Out-String } else { '' }
+    $alert = Update-AuthAlert -Output $authText -StatePath (Join-Path $logDir '.auth-alerted')
+    if ($alert) { Write-Log $alert }
 
     # 수집이 실패했어도 이전 빌드 결과가 남아 있으면 게시는 시도한다.
     & (Join-Path $root 'publish.ps1')
