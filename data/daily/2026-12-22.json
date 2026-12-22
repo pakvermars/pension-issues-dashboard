@@ -2,9 +2,9 @@
   "period": "daily",
   "key": "2026-12-22",
   "label": "2026-12-22 (화)",
-  "generated_at": "2026-12-22T14:01:28+09:00",
-  "item_count": 19,
-  "shortfall_note": "오늘 지금까지 나온 관련 기사는 19건입니다. 갱신될수록 늘어납니다.",
+  "generated_at": "2026-12-22T15:05:00+09:00",
+  "item_count": 20,
+  "shortfall_note": null,
   "items": [
     {
       "id": "09fe4a88266b",
@@ -165,6 +165,16 @@
       "source": "이데일리",
       "published": "2026-12-22",
       "url": "https://www.edaily.co.kr/News/Read?newsId=03909766645681144&mediaCodeNo=257"
+    },
+    {
+      "id": "b9cc6a214630",
+      "title": "이찬진 금감원장 \"주식 장기투자 세제 인센티브, F4 회의서 검토 중\"",
+      "summary": "이찬진 금융감독원장은 21일 기자간담회에서 장기 투자 관련 세제 인센티브 강화를 F4 회의에서 논의하고 있다고 밝혔다. 배당소득 분리과세를 기본으로 소득공제 강화 방안을 검토하며, 퇴직연금계좌 내 국내 주식형 펀드 비과세와 연금저축·IRP 세액공제 한도(현행 최대 900만원) 확대 등도 거론된다. 이 원장은 퇴직연금을 중심으로 감독 방향을 잡고 미국 401k에 준하는 장기투자 소득공제 강화 방안을 논의 중이라고 말했다.",
+      "category": "제도·규제",
+      "importance": 2,
+      "source": "포인트데일리",
+      "published": "2026-12-22",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330941"
     },
     {
       "id": "9d0a013b9b6f",
