@@ -2,7 +2,7 @@
   "period": "weekly",
   "key": "current",
   "label": "2026-12-16 ~ 2026-12-22",
-  "generated_at": "2026-12-23T07:38:41+09:00",
+  "generated_at": "2026-12-23T08:05:36+09:00",
   "item_count": 20,
   "shortfall_note": null,
   "items": [
@@ -71,6 +71,28 @@
       "published": "2026-12-16",
       "url": "https://www.fnnews.com/news/202612161453072099",
       "related": []
+    },
+    {
+      "id": "e9e826623d89",
+      "title": "공정위 조사 여파에 한투증권 ELB 중단…연말 퇴직연금 자금 향방 촉각",
+      "summary": "공정거래위원회가 지난 9일 한국투자·미래에셋·NH투자·삼성·KB·신한투자증권 등 대형 증권사 6곳을 상대로 원리금보장형 퇴직연금 상품의 금리 담합 의혹 현장조사에 착수했다. 조사 대상인 한국투자증권은 17일 불확실성을 이유로 퇴직연금 계좌용 ELB 12월 발행분을 일시 중단했으며 내년 1월부터 다시 발행할 예정이라고 밝혔다. 한국투자증권은 올해 국내 증권사 전체 ELB 발행액 31조9458억원 가운데 6조947억원(19.1%)을 차지한 최대 발행사다. 업계 일각은 자금이 은행 예금으로 몰릴 것으로 보지만, 예금 금리가 ELB와 보험사 GIC보다 낮아 다른 증권사가 물량을 나눠 가질 것이라는 분석도 나온다.",
+      "category": "업계·경쟁사",
+      "importance": 3,
+      "source": "글로벌에픽",
+      "published": "2026-12-22",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026122208233478577cc35ccc5c_29",
+      "related": [
+        {
+          "title": "한투증권, 퇴직연금 ELB 발행 일시 중단…공정위 조사 여파",
+          "source": "데일리안",
+          "url": "https://www.dailian.co.kr/news/view/1728842/?sc=Naver"
+        },
+        {
+          "title": "퇴직연금 ELB 금리, 정상 거래와 담합 사이",
+          "source": "뉴스퀘스트",
+          "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307467"
+        }
+      ]
     },
     {
       "id": "35105f179270",
@@ -181,17 +203,6 @@
       "source": "매일노동뉴스",
       "published": "2026-12-22",
       "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238370",
-      "related": []
-    },
-    {
-      "id": "e9e826623d89",
-      "title": "공정위 조사 여파에 한투증권 ELB 중단…연말 퇴직연금 자금 향방 촉각",
-      "summary": "공정거래위원회가 지난 9일 한국투자·미래에셋·NH투자·삼성·KB·신한투자증권 등 대형 증권사 6곳을 상대로 원리금보장형 퇴직연금 상품의 금리 담합 의혹 현장조사에 착수했다. 조사 대상인 한국투자증권은 17일 불확실성을 이유로 퇴직연금 계좌용 ELB 12월 발행분을 일시 중단했으며 내년 1월부터 다시 발행할 예정이라고 밝혔다. 한국투자증권은 올해 국내 증권사 전체 ELB 발행액 31조9458억원 가운데 6조947억원(19.1%)을 차지한 최대 발행사다. 업계 일각은 자금이 은행 예금으로 몰릴 것으로 보지만, 예금 금리가 ELB와 보험사 GIC보다 낮아 다른 증권사가 물량을 나눠 가질 것이라는 분석도 나온다.",
-      "category": "업계·경쟁사",
-      "importance": 3,
-      "source": "글로벌에픽",
-      "published": "2026-12-22",
-      "url": "https://www.globalepic.co.kr/view.php?ud=2026122208233478577cc35ccc5c_29",
       "related": []
     },
     {
