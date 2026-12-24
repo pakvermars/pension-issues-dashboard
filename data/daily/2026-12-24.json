@@ -2,9 +2,9 @@
   "period": "daily",
   "key": "2026-12-24",
   "label": "2026-12-24 (목)",
-  "generated_at": "2026-12-24T10:01:31+09:00",
-  "item_count": 15,
-  "shortfall_note": "오늘 지금까지 나온 관련 기사는 15건입니다. 갱신될수록 늘어납니다.",
+  "generated_at": "2026-12-24T10:38:17+09:00",
+  "item_count": 16,
+  "shortfall_note": "오늘 지금까지 나온 관련 기사는 16건입니다. 갱신될수록 늘어납니다.",
   "items": [
     {
       "id": "e7af575b28e2",
@@ -125,6 +125,16 @@
       "source": "파이낸셜리뷰",
       "published": "2026-12-24",
       "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47457"
+    },
+    {
+      "id": "bfda5be51786",
+      "title": "신한투자증권, 미래사업지원실 신설 '은행·증권 협업↑'…정상혁-이선훈 '투톱'",
+      "summary": "신한투자증권이 정상혁·이선훈 각자대표 체제 출범을 앞두고 2027년 1월 1일자 조직개편을 단행한다고 24일 밝혔다. 정상혁 미래사업총괄 대표 직속으로 미래사업지원실을 신설해 은행과 증권 간 WM·CIB 협업 체계를 고도화한다. 퇴직연금 성장 역량을 결집하기 위해 연금사업본부를 미래사업지원실로 편입한다. 사이버보안부와 AI거버넌스팀도 신설한다.",
+      "category": "업계·경쟁사",
+      "importance": 2,
+      "source": "한국금융신문",
+      "published": "2026-12-24",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612240951599360179ad43907_18"
     },
     {
       "id": "fedb3e2d9318",
