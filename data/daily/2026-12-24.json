@@ -2,9 +2,9 @@
   "period": "daily",
   "key": "2026-12-24",
   "label": "2026-12-24 (목)",
-  "generated_at": "2026-12-24T13:01:59+09:00",
-  "item_count": 19,
-  "shortfall_note": "오늘 지금까지 나온 관련 기사는 19건입니다. 갱신될수록 늘어납니다.",
+  "generated_at": "2026-12-24T15:01:24+09:00",
+  "item_count": 20,
+  "shortfall_note": null,
   "items": [
     {
       "id": "e7af575b28e2",
@@ -15,6 +15,16 @@
       "source": "이코노믹리뷰",
       "published": "2026-12-24",
       "url": "https://www.econovill.com/news/articleView.html?idxno=762117"
+    },
+    {
+      "id": "02c80b9bf3fb",
+      "title": "NH·키움증권 퇴직연금 ELS…같은 기초자산, 다른 손실한도",
+      "summary": "NH투자증권이 선점해 온 퇴직연금 전용 ELS 시장에 키움증권이 가세해, 인텔·팔란티어를 기초자산으로 한 양사 상품이 오는 30일 함께 발행된다. 세전 연 제시 수익률은 NH투자증권 제124회가 13.3%로 키움증권 연금 ELS 제2회(13.1%)보다 0.2%포인트 높다. 반면 키움증권은 3차부터 조기상환 기준이 5~10%포인트 낮고 만기 최대 원금손실률을 NH투자증권(40%)의 절반인 20%로 제한했다. 이에 따라 NH투자증권 상품은 1등급 고난도금융투자상품으로, 키움증권 상품은 2등급으로 분류됐다.",
+      "category": "업계·경쟁사",
+      "importance": 4,
+      "source": "프레스나인",
+      "published": "2026-12-24",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90984"
     },
     {
       "id": "ee0c22eff7e0",
