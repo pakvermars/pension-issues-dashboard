@@ -2,9 +2,9 @@
   "period": "daily",
   "key": "2026-12-26",
   "label": "2026-12-26 (토)",
-  "generated_at": "2026-12-26T15:01:21+09:00",
-  "item_count": 15,
-  "shortfall_note": "오늘 지금까지 나온 관련 기사는 15건입니다. 갱신될수록 늘어납니다.",
+  "generated_at": "2026-12-26T16:38:17+09:00",
+  "item_count": 16,
+  "shortfall_note": "오늘 지금까지 나온 관련 기사는 16건입니다. 갱신될수록 늘어납니다.",
   "items": [
     {
       "id": "cb5ac15d3bce",
@@ -155,6 +155,16 @@
       "source": "스트레이트뉴스",
       "published": "2026-12-26",
       "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318565"
+    },
+    {
+      "id": "df3ec7c33318",
+      "title": "[이기자의 메디컬나우] 손호준, 복지부 인구실장 승진···국장 TO '4'",
+      "summary": "손호준 보건복지부 연금정책관이 인구·사회서비스정책실장으로 승진해 28일자로 발령이 났다. 은성호 실장의 이달 말 퇴직에 따른 후임 인사로, 손 실장과 국장 2명이 청와대에 추천됐다. 손 실장은 복지부 고위공무원 나급 직책으로 장애인정책국장과 연금정책관을 거쳤다. 이번 승진으로 내년 정기인사 고위직 승진 TO는 현재로선 4명으로 전망된다.",
+      "category": "제도·규제",
+      "importance": 1,
+      "source": "시사저널이코노미",
+      "published": "2026-12-26",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426026"
     }
   ]
 }
