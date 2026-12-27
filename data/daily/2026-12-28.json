@@ -2,9 +2,9 @@
   "period": "daily",
   "key": "2026-12-28",
   "label": "2026-12-28 (월)",
-  "generated_at": "2026-12-28T07:38:26+09:00",
-  "item_count": 13,
-  "shortfall_note": "오늘 지금까지 나온 관련 기사는 13건입니다. 갱신될수록 늘어납니다.",
+  "generated_at": "2026-12-28T08:01:45+09:00",
+  "item_count": 14,
+  "shortfall_note": "오늘 지금까지 나온 관련 기사는 14건입니다. 갱신될수록 늘어납니다.",
   "items": [
     {
       "id": "6cf701a1d0b0",
@@ -115,6 +115,16 @@
       "source": "MBC",
       "published": "2026-12-28",
       "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003499_37012.html"
+    },
+    {
+      "id": "698effe8f6eb",
+      "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력 추진 外",
+      "summary": "하나증권이 각자대표 책임경영 체제를 기반으로 조직개편을 실시했다. 연금사업단에 연금RM실을 신설해 기업고객 대상 영업과 전문적인 연금 컨설팅을 확대하는 등 퇴직연금 시장 경쟁력 강화에 나선다. WM기획본부를 대표이사 직속으로 신설하고 AI디지털전략본부를 AI디지털그룹으로 확대 개편했다. 조직개편과 함께 부사장 2명, 전무 4명 승진과 상무 6명 선임 인사를 단행했다.",
+      "category": "업계·경쟁사",
+      "importance": 2,
+      "source": "리얼캐스트",
+      "published": "2026-12-28",
+      "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32411"
     },
     {
       "id": "8f7794740874",
