@@ -1,7 +1,11 @@
 {
   "date": "2027-01-01",
   "urls": [
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=734436",
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=734450",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753648&ref=A",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753654&ref=A",
+    "https://www.aflnews.co.kr/news/articleView.html?idxno=334710",
     "https://www.dailian.co.kr/news/view/1734588/?sc=Naver",
     "https://www.dailian.co.kr/news/view/1734589/?sc=Naver",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1735567",
@@ -17,8 +21,12 @@
     "https://www.newsis.com/view/NISX20270101_0003932063",
     "https://www.newsis.com/view/NISX20270101_0003932065",
     "https://www.newsway.co.kr/news/view?ud=2026122915500978574",
+    "https://www.sedaily.com/article/20133062?ref=naver",
     "https://www.segye.com/newsView/20261217520813?OutUrl=naver",
     "https://www.seoultimes.news/news/article.html?no=2000104260",
+    "https://www.tfmedia.co.kr/news/article.html?no=210085",
+    "https://www.tfmedia.co.kr/news/article.html?no=210157",
+    "https://www.yna.co.kr/view/AKR20261230171700002?input=1195m",
     "https://www.yna.co.kr/view/AKR20261231164400002?input=1195m",
     "https://www.yna.co.kr/view/AKR20270101009300081?input=1195m"
   ]
